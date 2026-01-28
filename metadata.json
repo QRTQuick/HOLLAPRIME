@@ -1,0 +1,7 @@
+{
+  "name": "HOLLAxPRIME",
+  "description": "An AI-powered business analysis tool that evaluates strategies and legal frameworks, caching results directly to your device. Built by Quick Red Tech.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
