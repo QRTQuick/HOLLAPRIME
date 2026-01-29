@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hollaxprime.app/sitemap.xml
+Sitemap: https://hollaprime.vercel.app/sitemap.xml
